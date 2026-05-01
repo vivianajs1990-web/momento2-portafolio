@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Portafolio — Momento 2</title>
+  <link rel="stylesheet" href="estilos.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ==================== NAVEGACIÓN ==================== -->
+  <nav id="navbar" class="navbar">
+    <div class="navbar__logo">
+      <span class="navbar__logo-icono">✦</span>
+      <span class="navbar__logo-texto">MiPortafolio</span>
+    </div>
+
+    <!-- Anclas de navegación entre secciones -->
+    <ul class="navbar__menu">
+      <li><a href="#inicio"    class="navbar__enlace">Inicio</a></li>
+      <li><a href="#sobre-mi" class="navbar__enlace">Sobre mí</a></li>
+      <li><a href="#habilidades" class="navbar__enlace">Habilidades</a></li>
+      <li><a href="#proyectos"   class="navbar__enlace">Proyectos</a></li>
+      <li><a href="#contacto"   class="navbar__enlace navbar__enlace--cta">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- ==================== SECCIÓN 1: HERO (INICIO) ==================== -->
+  <!-- Modelo de Caja #1: padding grande, border-bottom decorativo -->
+  <section id="inicio" class="hero">
+    <div class="hero__contenedor">
+      <p class="hero__subtitulo">Desarrolladora Web Junior</p>
+      <h1 class="hero__titulo">Hola, soy <span class="hero__titulo--acento">Ana García</span></h1>
+      <p class="hero__descripcion">
+        Apasionada por crear experiencias digitales bonitas y funcionales.
+        Estudiante de Desarrollo Web con enfoque en diseño accesible.
+      </p>
+      <div class="hero__botones">
+        <a href="#proyectos" class="boton boton--primario">Ver proyectos</a>
+        <a href="#contacto"  class="boton boton--secundario">Contáctame</a>
+      </div>
+    </div>
+    <div class="hero__decoracion" aria-hidden="true">
+      <div class="hero__circulo hero__circulo--grande"></div>
+      <div class="hero__circulo hero__circulo--mediano"></div>
+      <div class="hero__circulo hero__circulo--pequeno"></div>
+    </div>
+  </section>
+
+  <!-- ==================== SECCIÓN 2: SOBRE MÍ ==================== -->
+  <!-- Modelo de Caja #2: margin auto para centrado, padding interno, border izquierdo -->
+  <section id="sobre-mi" class="sobre-mi">
+    <div class="contenedor">
+      <div class="titulo-seccion">
+        <span class="titulo-seccion__etiqueta">— 01</span>
+        <h2 class="titulo-seccion__texto">Sobre mí</h2>
+      </div>
+
+      <div class="sobre-mi__grid">
+        <div class="sobre-mi__foto-wrapper">
+          <div class="sobre-mi__foto">
+            <div class="sobre-mi__foto-placeholder">AG</div>
+          </div>
+        </div>
+
+        <div class="sobre-mi__info">
+          <p class="sobre-mi__parrafo">
+            Soy estudiante de Ingeniería de Sistemas en quinto semestre, con especial
+            interés en el desarrollo frontend. Me encanta transformar ideas en interfaces
+            limpias y fáciles de usar.
+          </p>
+          <p class="sobre-mi__parrafo">
+            Cuando no estoy programando, disfruto del diseño gráfico, la fotografía
+            y aprender idiomas. Actualmente estudio inglés y portugués.
+          </p>
+
+          <div class="sobre-mi__datos">
+            <div class="dato-personal">
+              <span class="dato-personal__icono">📍</span>
+              <span class="dato-personal__texto">Bogotá, Colombia</span>
+            </div>
+            <div class="dato-personal">
+              <span class="dato-personal__icono">🎓</span>
+              <span class="dato-personal__texto">Ingeniería de Sistemas — 5° semestre</span>
+            </div>
+            <div class="dato-personal">
+              <span class="dato-personal__icono">💼</span>
+              <span class="dato-personal__texto">Disponible para prácticas</span>
+            </div>
+          </div>
+
+          <a href="#contacto" class="boton boton--primario">Hablemos</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECCIÓN 3: HABILIDADES ==================== -->
+  <!-- Modelo de Caja #3: cards con padding, margin entre ellas, border-radius y border -->
+  <section id="habilidades" class="habilidades">
+    <div class="contenedor">
+      <div class="titulo-seccion titulo-seccion--claro">
+        <span class="titulo-seccion__etiqueta">— 02</span>
+        <h2 class="titulo-seccion__texto">Habilidades</h2>
+      </div>
+
+      <div class="habilidades__grid">
+
+        <!-- Card usando clase reutilizable .card -->
+        <article class="card card--habilidad">
+          <div class="card__icono">🌐</div>
+          <h3 class="card__titulo">Frontend</h3>
+          <ul class="card__lista">
+            <li>HTML5 semántico</li>
+            <li>CSS3 / Flexbox / Grid</li>
+            <li>JavaScript (ES6+)</li>
+            <li>React.js (básico)</li>
+          </ul>
+          <div class="barra-progreso">
+            <div class="barra-progreso__relleno" style="width: 70%"></div>
+          </div>
+          <span class="barra-progreso__etiqueta">70% dominio</span>
+        </article>
+
+        <article class="card card--habilidad">
+          <div class="card__icono">⚙️</div>
+          <h3 class="card__titulo">Backend</h3>
+          <ul class="card__lista">
+            <li>Python / Flask</li>
+            <li>Node.js (básico)</li>
+            <li>SQL / MySQL</li>
+            <li>REST APIs</li>
+          </ul>
+          <div class="barra-progreso">
+            <div class="barra-progreso__relleno" style="width: 50%"></div>
+          </div>
+          <span class="barra-progreso__etiqueta">50% dominio</span>
+        </article>
+
+        <article class="card card--habilidad">
+          <div class="card__icono">🎨</div>
+          <h3 class="card__titulo">Diseño</h3>
+          <ul class="card__lista">
+            <li>Figma</li>
+            <li>Adobe XD</li>
+            <li>Diseño responsivo</li>
+            <li>Accesibilidad web</li>
+          </ul>
+          <div class="barra-progreso">
+            <div class="barra-progreso__relleno" style="width: 60%"></div>
+          </div>
+          <span class="barra-progreso__etiqueta">60% dominio</span>
+        </article>
+
+        <article class="card card--habilidad">
+          <div class="card__icono">🛠️</div>
+          <h3 class="card__titulo">Herramientas</h3>
+          <ul class="card__lista">
+            <li>Git / GitHub</li>
+            <li>VS Code</li>
+            <li>Chrome DevTools</li>
+            <li>Postman</li>
+          </ul>
+          <div class="barra-progreso">
+            <div class="barra-progreso__relleno" style="width: 80%"></div>
+          </div>
+          <span class="barra-progreso__etiqueta">80% dominio</span>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECCIÓN 4: PROYECTOS ==================== -->
+  <!-- Modelo de Caja #4: cards con margen, padding y borde visible -->
+  <section id="proyectos" class="proyectos">
+    <div class="contenedor">
+      <div class="titulo-seccion">
+        <span class="titulo-seccion__etiqueta">— 03</span>
+        <h2 class="titulo-seccion__texto">Proyectos</h2>
+      </div>
+
+      <div class="proyectos__grid">
+
+        <article class="card card--proyecto">
+          <div class="card--proyecto__imagen card--proyecto__imagen--1">
+            <span class="card--proyecto__categoria">Web App</span>
+          </div>
+          <div class="card--proyecto__cuerpo">
+            <h3 class="card__titulo">Lista de Tareas</h3>
+            <p class="card__descripcion">
+              Aplicación de gestión de tareas con localStorage, filtros por
+              estado y diseño responsivo. Construida con HTML, CSS y JS vanilla.
+            </p>
+            <div class="card--proyecto__tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <div class="card--proyecto__enlaces">
+              <a href="#" class="boton boton--pequeno">Ver demo</a>
+              <a href="#" class="boton boton--pequeno boton--secundario">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card--proyecto">
+          <div class="card--proyecto__imagen card--proyecto__imagen--2">
+            <span class="card--proyecto__categoria">Sitio Web</span>
+          </div>
+          <div class="card--proyecto__cuerpo">
+            <h3 class="card__titulo">Tienda de Plantas</h3>
+            <p class="card__descripcion">
+              Catálogo online para una tienda local de plantas. Incluye
+              carrito de compras básico y página de detalle de producto.
+            </p>
+            <div class="card--proyecto__tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS Grid</span>
+              <span class="tag">Flexbox</span>
+            </div>
+            <div class="card--proyecto__enlaces">
+              <a href="#" class="boton boton--pequeno">Ver demo</a>
+              <a href="#" class="boton boton--pequeno boton--secundario">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card--proyecto">
+          <div class="card--proyecto__imagen card--proyecto__imagen--3">
+            <span class="card--proyecto__categoria">API REST</span>
+          </div>
+          <div class="card--proyecto__cuerpo">
+            <h3 class="card__titulo">API de Recetas</h3>
+            <p class="card__descripcion">
+              Backend con Flask y MySQL que expone endpoints para gestionar
+              recetas de cocina. Documentado con Swagger.
+            </p>
+            <div class="card--proyecto__tags">
+              <span class="tag">Python</span>
+              <span class="tag">Flask</span>
+              <span class="tag">MySQL</span>
+            </div>
+            <div class="card--proyecto__enlaces">
+              <a href="#" class="boton boton--pequeno">Ver demo</a>
+              <a href="#" class="boton boton--pequeno boton--secundario">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECCIÓN 5: INSPECTOR / CAJA BOX MODEL ==================== -->
+  <section id="caja-modelo" class="modelo-caja">
+    <div class="contenedor">
+      <div class="titulo-seccion titulo-seccion--claro">
+        <span class="titulo-seccion__etiqueta">— 04</span>
+        <h2 class="titulo-seccion__texto">Modelo de Caja (Box Model)</h2>
+        <p class="titulo-seccion__bajada">
+          Visualización educativa de cómo funciona el modelo de caja en CSS.
+          Abre el Inspector de tu navegador (F12) para ver las propiedades en acción.
+        </p>
+      </div>
+
+      <div class="boxmodel-demo">
+        <!-- Diagrama visual del box model -->
+        <div class="boxmodel-diagrama">
+          <div class="bm-margin">
+            <span class="bm-etiqueta bm-etiqueta--margin">margin</span>
+            <div class="bm-border">
+              <span class="bm-etiqueta bm-etiqueta--border">border</span>
+              <div class="bm-padding">
+                <span class="bm-etiqueta bm-etiqueta--padding">padding</span>
+                <div class="bm-content">
+                  <span class="bm-etiqueta bm-etiqueta--content">content</span>
+                  <code class="bm-codigo">
+                    width: 200px<br/>
+                    height: 80px
+                  </code>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Código de referencia -->
+        <div class="boxmodel-codigo">
+          <h3 class="boxmodel-codigo__titulo">Código CSS de referencia</h3>
+          <pre class="codigo-bloque"><code><span class="css-selector">.mi-caja</span> {
+  <span class="css-propiedad">/* Contenido */</span>
+  <span class="css-propiedad">width</span>: <span class="css-valor">200px</span>;
+  <span class="css-propiedad">height</span>: <span class="css-valor">80px</span>;
+
+  <span class="css-propiedad">/* Relleno interno */</span>
+  <span class="css-propiedad">padding</span>: <span class="css-valor">20px 30px</span>;
+
+  <span class="css-propiedad">/* Borde */</span>
+  <span class="css-propiedad">border</span>: <span class="css-valor">3px solid #2d6a4f</span>;
+
+  <span class="css-propiedad">/* Margen externo */</span>
+  <span class="css-propiedad">margin</span>: <span class="css-valor">40px auto</span>;
+
+  <span class="css-propiedad">/* Tamaño real */</span>
+  <span class="css-propiedad">box-sizing</span>: <span class="css-valor">border-box</span>;
+}</code></pre>
+
+          <div class="boxmodel-tabla">
+            <h4 class="boxmodel-tabla__titulo">Resumen de capas</h4>
+            <table class="tabla">
+              <thead>
+                <tr>
+                  <th>Capa</th>
+                  <th>Propiedad CSS</th>
+                  <th>¿Qué hace?</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="badge badge--content">content</span></td>
+                  <td><code>width / height</code></td>
+                  <td>Área del contenido real</td>
+                </tr>
+                <tr>
+                  <td><span class="badge badge--padding">padding</span></td>
+                  <td><code>padding</code></td>
+                  <td>Espacio interior entre contenido y borde</td>
+                </tr>
+                <tr>
+                  <td><span class="badge badge--border">border</span></td>
+                  <td><code>border</code></td>
+                  <td>Línea visible alrededor del elemento</td>
+                </tr>
+                <tr>
+                  <td><span class="badge badge--margin">margin</span></td>
+                  <td><code>margin</code></td>
+                  <td>Espacio exterior entre elementos</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECCIÓN 6: CONTACTO ==================== -->
+  <section id="contacto" class="contacto">
+    <div class="contenedor">
+      <div class="titulo-seccion">
+        <span class="titulo-seccion__etiqueta">— 05</span>
+        <h2 class="titulo-seccion__texto">Contacto</h2>
+        <p class="titulo-seccion__bajada">¿Tienes un proyecto o propuesta? ¡Escríbeme!</p>
+      </div>
+
+      <div class="contacto__grid">
+        <div class="contacto__info">
+          <div class="contacto__item">
+            <span class="contacto__icono">📧</span>
+            <div>
+              <p class="contacto__label">Email</p>
+              <a href="mailto:ana@ejemplo.com" class="contacto__valor">ana@ejemplo.com</a>
+            </div>
+          </div>
+          <div class="contacto__item">
+            <span class="contacto__icono">💼</span>
+            <div>
+              <p class="contacto__label">LinkedIn</p>
+              <a href="#" class="contacto__valor">linkedin.com/in/anagarcia</a>
+            </div>
+          </div>
+          <div class="contacto__item">
+            <span class="contacto__icono">🐙</span>
+            <div>
+              <p class="contacto__label">GitHub</p>
+              <a href="#" class="contacto__valor">github.com/anagarcia</a>
+            </div>
+          </div>
+        </div>
+
+        <form class="formulario" onsubmit="return false;">
+          <div class="formulario__grupo">
+            <label for="nombre" class="formulario__etiqueta">Nombre</label>
+            <input type="text" id="nombre" name="nombre"
+                   class="formulario__campo" placeholder="Tu nombre completo" />
+          </div>
+          <div class="formulario__grupo">
+            <label for="email" class="formulario__etiqueta">Email</label>
+            <input type="email" id="email" name="email"
+                   class="formulario__campo" placeholder="tu@email.com" />
+          </div>
+          <div class="formulario__grupo">
+            <label for="mensaje" class="formulario__etiqueta">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="5"
+                      class="formulario__campo formulario__campo--textarea"
+                      placeholder="¿En qué puedo ayudarte?"></textarea>
+          </div>
+          <button type="submit" class="boton boton--primario boton--ancho">
+            Enviar mensaje ✦
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PIE DE PÁGINA ==================== -->
+  <footer class="pie">
+    <div class="contenedor pie__contenido">
+      <p class="pie__texto">
+        © 2025 Ana García — Desarrollado con ❤️ y mucho CSS
+      </p>
+      <a href="#inicio" class="pie__subir">↑ Volver arriba</a>
+    </div>
+  </footer>
+
+</body>
+</html>
